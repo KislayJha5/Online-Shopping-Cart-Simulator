@@ -1,3 +1,6 @@
+TO RUN THE PROJECT USE VS CODE
+Open the .py file, copy the code and paste it to VS CODE then run the code.
+
 Q. How can we simulate a shopping cart system that allows product selection, quantity update, and 
 checkout price calculation?
 Answer - 
